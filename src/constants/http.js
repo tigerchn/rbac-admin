@@ -1,0 +1,6 @@
+/** HTTP 与接口约定 */
+export const HTTP_SUCCESS_CODE = 200
+export const HTTP_UNAUTHORIZED_CODE = 401
+export const HTTP_CAPTCHA_REQUIRED_CODE = 428
+export const HTTP_TOO_MANY_REQUESTS_CODE = 429
+export const REQUEST_TIMEOUT = 15000
